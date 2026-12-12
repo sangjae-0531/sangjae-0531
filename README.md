@@ -13,5 +13,5 @@ KAIST MFE | Quant · Derivatives · Financial AI
 Python · TypeScript · Git · REST API / WebSocket · MCP · Machine Learning / Deep Learning · LLM
 
 ### Background
-UNIST 산업공학·경영학 (복수전공) · KAIST 금융공학 석사과정
+UNIST 산업공학·경영학 (복수전공) · KAIST 금융공학 석사과정<br>
 투자자산운용사
