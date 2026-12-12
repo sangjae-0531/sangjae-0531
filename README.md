@@ -10,7 +10,7 @@ KAIST MFE | Quant · Derivatives · Financial AI
 - **서울대 빅데이터 핀테크 AI 과정 11기** — 팀 프로젝트 ([fin-tech-7](https://github.com/fin-tech-7))
 
 ### Tech Stack
-Python · TypeScript · Git · REST API / WebSocket · MCP · Machine Learning / Deep Learning · LLM
+Python · Git · REST API / WebSocket · MCP · Machine Learning / Deep Learning · LLM
 
 ### Background
 UNIST 산업공학·경영학 (복수전공) · KAIST 금융공학 석사과정<br>
